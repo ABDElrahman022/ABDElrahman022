@@ -1,11 +1,12 @@
 # 💫 About Me:
-<ul align="left">
-    <li>🔭 I’m currently working as a <code>Coding Instructor @ iSchool</code>, bridging the gap between AI concepts and future developers.</li>
-    <li>👯 I’m looking to collaborate on <code>Generative AI (RAG)</code>, <code>LLMs</code>, and <code>Open Source Python projects</code>.</li>
-    <li>🌱 I’m currently deepening my knowledge in <code>Advanced MLOps</code>, <code>System Design</code>, and <code>Cloud AI Architectures</code>.</li>
-    <li>💬 Ask me about <code>Building RAG Chatbots</code>, <code>Computer Vision</code>, <code>Python</code>, and <code>Tech Education</code>.</li>
-    <li>⚡ Fun fact: <b>I graduated 1st in my class (Distinction with Honors)</b> while balancing coding, teaching, and leading tech communities!</li>
-</ul>
+
+<p align="left">
+  🔭 I’m currently working as a <strong>Coding Instructor @ iSchool</strong>, bridging the gap between AI concepts and future developers.<br>
+  👯 I’m looking to collaborate on <strong>Generative AI (RAG), LLMs, and Open Source Python projects</strong>.<br>
+  🌱 I’m currently deepening my knowledge in <strong>Advanced MLOps, System Design, and Cloud AI Architectures</strong>.<br>
+  💬 Ask me about <strong>Building RAG Chatbots, Computer Vision, Python, and Tech Education</strong>.<br>
+  ⚡ Fun fact: <strong>I graduated 1st in my class (Distinction with Honors)</strong> while balancing coding, teaching, and leading tech communities!
+</p>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelrahman-muhammed) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:a.muhmed@outlook.com) 
